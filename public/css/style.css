@@ -1,0 +1,121 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.container{
+    flex: 1;
+}
+
+
+.navbar{
+    height: 6rem;
+    background-color: white;
+}
+
+.fa-solid{
+    color: #00b4d8;
+    font-size: 2rem;
+}
+.nav-link {
+    font-weight: 600 !important;
+    color: black !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.nav-link:hover {
+    transform: scale(1.3) !important; /* smoothly enlarge */
+    color: #105dc2 !important;
+}
+
+.nav-link.active {
+    color: #105dc2 !important;
+    /* border-bottom: 2px solid #105dc2 !important; */
+}
+
+
+
+/* footer */
+
+.f-info-socialmedia a{
+    color: black;
+    font-size: 1.5rem;
+    margin-right: 8px;
+}
+
+.f-info-terms a{
+    text-decoration: none !important;
+    color: black;
+    gap: 1rem;
+}
+
+.f-info-terms a:hover{
+    text-decoration: underline !important;
+}
+
+.f-info-socialmedia,.f-info-terms,.companyName{
+    width: 100% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.f-info-socialmedia i:hover{
+    font-size: 1.7rem !important;
+}
+
+.f-info{
+    text-align: center;
+    display: flex;
+    height: 8rem;
+    background-color: rgb(229, 229, 229);
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+.card{
+    border: none !important;
+    margin-bottom: 2rem !important;
+}
+
+.card-img-top{
+    border-radius: 1rem !important ;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-img-container {
+  position: relative;
+}
+
+.card-img-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+
+/* show img */
+
+.show-img{
+    height: 40vh;
+}
+
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+    
+}

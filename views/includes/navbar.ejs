@@ -1,0 +1,52 @@
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fa-solid fa-bag-shopping"></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+  <a class="nav-link <%= currentPath === '/listings' || currentPath === '/search' ? 'active' : '' %>" href="/listings">Home</a>
+</li>
+
+<li class="nav-item">
+  <a class="nav-link <%= currentPath === '/listings/men' ? 'active' : '' %>" href="/listings/men">Shop Men</a>
+</li>
+<li class="nav-item">
+  <a class="nav-link <%= currentPath === '/listings/women' ? 'active' : '' %>" href="/listings/women">Shop Women</a>
+</li>
+<li class="nav-item">
+  <a class="nav-link <%= currentPath === '/listings/elect' ? 'active' : '' %>" href="/listings/elect">Electronics</a>
+</li>
+<li class="nav-item">
+  <a class="nav-link <%= currentPath === '/listings/others' ? 'active' : '' %>" href="/listings/others">More</a>
+</li>
+<li class="nav-item">
+  <a class="nav-link <%= currentPath === '/listings/new' ? 'active' : '' %>" href="/listings/new">Add product</a>
+</li>
+<li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Info
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/">About us</a></li>
+            <li><a class="dropdown-item" href="#"></a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#"></a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search" action="/search" method="get">
+  <input class="form-control me-2" 
+         type="search" 
+         name="q" 
+         placeholder="Search" 
+         aria-label="Search"/>
+  <button class="btn btn-outline-primary" type="submit">Search</button>
+</form>
+
+
+    </div>
+  </div>
+</nav>

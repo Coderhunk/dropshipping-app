@@ -1,0 +1,21 @@
+{
+  "name": "dropship-app",
+  "version": "1.0.0",
+  "description": "EJS + Express + MongoDB project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "ejs": "^3.1.10",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.1.0",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
